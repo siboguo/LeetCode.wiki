@@ -1,14 +1,26 @@
 A monotonic Queue is a data structure the elements from the front to the end is strictly either increasing or decreasing
-#Base code
-class MonotonicQueue {
+
+### `#Base code`
+
+ class MonotonicQueue {
+
     // Add n to end of queue
-    void push(int n);
-    // return max value in current queuq
-    int max();
+
+   void push(int n);
+
+   // return max value in current queuq
+
+   int max();
+
     // if n is first value remove it
-    void pop(int n);
+
+   void pop(int n);
+
 }
+***
+
 #Implementation
+
 public class MonotonicQueue
 	{
 		public static LinkedList<int> list = new LinkedList<int>();
