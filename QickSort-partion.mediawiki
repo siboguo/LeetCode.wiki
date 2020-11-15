@@ -1,0 +1,18 @@
+ private int partion(int[] nums,int left, int right){
+       if(left==right) return left;
+        int provit=nums[left];
+        int i=left;
+        int j=right+1;
+        while(true){
+            while(nums[++i]<provit){
+                if(i==right) break;
+            }
+            while(nums[--j]>provit){
+                if(j==left) break;
+            }
+            if(i>=j) break;
+            swap(nums,i,j);
+        }
+        swap(nums,j,left);
+        return j;
+    }
