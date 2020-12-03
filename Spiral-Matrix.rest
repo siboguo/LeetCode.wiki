@@ -1,0 +1,18 @@
+for (int layer = 0; layer < (n + 1) / 2; layer++) {
+            // direction 1 - traverse from left to right
+            for (int ptr = layer; ptr < n - layer; ptr++) {
+               ans.Add(matrix[layer][ptr]);
+            }
+            // direction 2 - traverse from top to bottom
+            for (int ptr = layer + 1; ptr < n - layer; ptr++) {
+                ans.Add(matrix[ptr][n - layer - 1]);
+            }
+            // direction 3 - traverse from right to left
+            for (int ptr = layer + 1; ptr < n - layer; ptr++) {
+                ans.Add(matrix[n - layer - 1][n - ptr - 1]);
+            }
+            // direction 4 - traverse from bottom to top
+            for (int ptr = layer + 1; ptr < n - layer - 1; ptr++) {
+                ans.Add(matrix[n - ptr - 1][layer]);
+            }
+        }
