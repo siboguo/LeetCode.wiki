@@ -1,0 +1,20 @@
+正向遍历：
+
+int[][] dp = new int[m][n];
+for (int i = 0; i < m; i++)
+    for (int j = 0; j < n; j++)
+        // 计算 dp[i][j]
+有时候我们反向遍历：
+
+for (int i = m - 1; i >= 0; i--)
+    for (int j = n - 1; j >= 0; j--)
+        // 计算 dp[i][j]
+有时候可能会斜向遍历：
+
+// 斜着遍历数组
+for (int l = 2; l <= n; l++) {
+    for (int i = 0; i <= n - l; i++) {
+        int j = l + i - 1;
+        // 计算 dp[i][j]
+    }
+}
